@@ -6,7 +6,7 @@
 > [!NOTE]
 > This devlog is mirrored from [Half Life](https://halflife.hackclub.com) ([open the project](https://halflife.hackclub.com/projects/cmv4ycgkp0gcu01n0ko29xq7v)). Editing it here will not change the platform's copy, and the next sync overwrites this file.
 
-> This week, I would like to design a 3D printed enclosure for the PCB MacroPad I designed last week.
+> This week, I have designed a 3D printed enclosure for the PCB MacroPad I designed last week. It will be printed in 2 parts.
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
